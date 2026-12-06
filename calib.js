@@ -1,15 +1,16 @@
 // =====================================================================
 //  calib.js  -  Speaker Calibrator for Max 9  ([v8 calib.js] object)
 //
-//  Measures every speaker with pink noise through the iPhone microphone
-//  (Continuity) placed at the listening position, and proposes for each:
+//  Measures every speaker with pink noise through a microphone placed at
+//  the listening position (a measurement mic, or any mic, including an
+//  iPhone via Continuity), and proposes for each:
 //    - GAIN  : so that every speaker reaches the same level at the centre
-//    - DELAY : computed from the distances (not measured: the iPhone's
-//              wireless latency is not reliable)
+//    - DELAY : computed from the distances (not measured: the input
+//              latency is unknown, and with wireless mics not stable)
 //    - EQ    : up to 4 parametric filters that make each speaker's tone
 //              match the MEDIAN of all speakers. Because speakers are
 //              compared with each other, the (non-flat) response of the
-//              iPhone microphone cancels out.
+//              microphone cancels out.
 //
 //  Written in "classic" JavaScript (ES5): works in both [v8] and [js].
 // =====================================================================
@@ -27,7 +28,7 @@ var FFTN = 8192;
 
 var NF_TIME = 2.0;            // s of background-noise recording
 var SPK_TIME = 3.3;           // s of pink noise per speaker
-var SEG_START = 0.8;          // s discarded at the start (Continuity latency)
+var SEG_START = 0.8;          // s discarded at the start (input latency)
 var GAP_TIME = 0.7;           // s of pause between speakers
 
 var EQ_MAXF = 4;              // max filters per speaker

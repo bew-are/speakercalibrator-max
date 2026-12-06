@@ -42,7 +42,7 @@
 						700.0,
 						27.0
 					],
-					"text" : "SPEAKER CALIBRATOR  -  iPhone microphone (Continuity) at the centre",
+					"text" : "SPEAKER CALIBRATOR  -  measurement microphone at the listening position",
 					"textcolor" : [
 						1.0,
 						1.0,
@@ -72,7 +72,7 @@
 						1050.0,
 						47.0
 					],
-					"text" : "1) Open the audio settings: Input = iPhone Microphone, Output = your DAC.   2) Tick the speakers in use, enter their DAC output and distance (m) from the centre.   3) iPhone at the centre, at ear height, bottom microphone pointing up, Mic Mode = Standard.   4) CALIBRATE, then VERIFY until 'Verify OK' appears.   5) EXPORT to save the values. Save the patch to remember the setup.",
+					"text" : "1) Open the audio settings: Input = your microphone, Output = your DAC.   2) Tick the speakers in use, enter their DAC output and distance (m) from the centre.   3) Microphone at the listening position, at ear height, pointing up (iPhone via Continuity: Mic Mode = Wide Spectrum).   4) CALIBRATE, then VERIFY until 'Verify OK' appears.   5) EXPORT to save the values. Save the patch to remember the setup.",
 					"textcolor" : [
 						0.85,
 						0.88,
@@ -641,7 +641,7 @@
 						120.0,
 						20.0
 					],
-					"text" : "iPhone input"
+					"text" : "Mic input"
 				}
 			},
 			{
@@ -4855,7 +4855,7 @@
 										400.0,
 										20.0
 									],
-									"text" : "input 1 = iPhone microphone (choose the device in Audio Status)"
+									"text" : "input 1 = measurement microphone (choose the device in Audio Status)"
 								}
 							}
 						],
